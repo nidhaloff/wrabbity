@@ -34,6 +34,6 @@
   "dependencies": {
     "amqplib": "^0.10.3",
     "debug": "^4.3.2",
-    "uuid": "^8.2.0"
+    "uuid": "^14.0.0"
   }
 }
